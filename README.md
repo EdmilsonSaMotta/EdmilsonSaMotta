@@ -1,5 +1,49 @@
 <h1>👋 &nbsp;Hi there, I'm Edmilson — Software Engineer focused on <strong>scalable products</strong>, <strong>performance</strong>, and <strong>modern architectures</strong>.</h1>
 
+<h2>🚀 &nbsp;Featured Projects & Case Studies</h2>
+
+<p>
+  Click any project below to explore <strong>close-up feature spotlights</strong>, <strong>engineering architecture</strong>, and <strong>product decisions</strong>.
+</p>
+
+<table>
+  <tr>
+    <td width="100%">
+      <a href="./cases/brieffa.md">
+        <img src="./assets/portfolio/brieffa-01-hero.png" alt="Brieffa — Freelance Design Marketplace" width="100%" />
+      </a>
+      <br />
+      <strong>Brieffa — SaaS Freelance Marketplace (Microfrontends & Dual Payments)</strong><br />
+      <sub>Astro SSR + React 18 SPA + Admin Panel · Asaas PIX & Stripe · Supabase Realtime & RLS · Playwright E2E</sub><br />
+      <a href="./cases/brieffa.md"><strong>→ View Case Study (Feature Spotlights & Architecture)</strong></a> · <a href="https://brieffa.com">Live Site</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <a href="./cases/jobup.md">
+        <img src="./assets/portfolio/jobup-01-hero.png" alt="JobUp — AI Career Pipeline & Zero-AI Autofill" width="100%" />
+      </a>
+      <br />
+      <strong>JobUp — AI Career Ecosystem (Flutter App + Chrome Extension + Hono BFF)</strong><br />
+      <sub>Zero-AI Deterministic Autofill · 8-Stage Kanban · Gmail Sync · Voice Mock Interviews (Fish Audio / Sherpa-ONNX)</sub><br />
+      <a href="./cases/jobup.md"><strong>→ View Case Study (Feature Spotlights & Architecture)</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <a href="./cases/meetapp.md">
+        <img src="./assets/portfolio/meetapp-01-hero.png" alt="MeetApp — Map-First Geolocation Social Platform" width="100%" />
+      </a>
+      <br />
+      <strong>MeetApp — Map-First Social Platform for Real-World Activities</strong><br />
+      <sub>Flutter (iOS / Android / Web) · Geolocation & Bottom Sheets · Auto Group Chat · Safety-First · PT-BR/EN</sub><br />
+      <a href="./cases/meetapp.md"><strong>→ View Case Study (Feature Spotlights & Architecture)</strong></a> · <a href="https://meetapp-six.vercel.app">Live Web</a>
+    </td>
+  </tr>
+</table>
+
+<hr />
+
 <h2>👨🏻‍💻 &nbsp;About Me</h2>
 
 ⚠️ Modern products don’t scale with <strong>messy codebases</strong> and <strong>disconnected systems</strong>.
@@ -27,7 +71,7 @@
 <h2>📌 &nbsp;Front-End Engineering & Scalability</h2>
 
 <p>
-I build scalable applications using modern technologies such as <strong>React.js</strong>, <strong>Angular</strong>, <strong>Vue.js</strong>, <strong>Next.js</strong>, <strong>TypeScript</strong>, and <strong>JavaScript</strong>.<br>
+I build scalable applications using modern technologies such as <strong>React.js</strong>, <strong>Angular</strong>, <strong>Vue.js</strong>, <strong>Next.js</strong>, <strong>Astro</strong>, <strong>Flutter</strong>, <strong>TypeScript</strong>, and <strong>JavaScript</strong>.<br>
 My focus is on <strong>reusable components</strong>, <strong>responsive interfaces</strong>, <strong>clean architecture</strong>, maintainability, and scalable front-end ecosystems.<br>
 I also have strong experience developing <strong>Design Systems</strong>, component libraries, landing pages, dashboards, and desktop applications.<br>
 </p>
@@ -35,7 +79,7 @@ I also have strong experience developing <strong>Design Systems</strong>, compon
 <h2>📌 &nbsp;Back-End & Integrations</h2>
 
 <p>
-Beyond front-end engineering, I also work with <strong>Node.js</strong>, APIs, authentication flows, automation systems, real-time features, cloud services, and <strong>third-party integrations</strong> focused on scalability and reliability.<br>
+Beyond front-end engineering, I also work with <strong>Node.js</strong>, <strong>Hono</strong>, <strong>Supabase</strong>, APIs, authentication flows, automation systems, real-time features, cloud services, and <strong>third-party integrations</strong> (Stripe, Asaas, Gmail, Firebase) focused on scalability and reliability.<br>
 I enjoy building reliable systems with <strong>strong architecture</strong>, maintainability, and <strong>performance optimization</strong>.
 </p>
 
@@ -62,9 +106,10 @@ From <strong>rendering optimization</strong> and <strong>API performance</strong
 
 <h2>🎯 &nbsp;Specialties</h2>
 
-🔹 <strong>React, Angular, Vue.js & Next.js</strong><br>
+🔹 <strong>React, Angular, Vue.js, Astro & Next.js</strong><br>
+🔹 <strong>Flutter / Dart & Chrome Extensions (MV3)</strong><br>
 🔹 <strong>TypeScript & JavaScript</strong><br>
-🔹 <strong>Node.js & API Integrations</strong><br>
+🔹 <strong>Node.js, Hono, Supabase & API Integrations</strong><br>
 🔹 <strong>Front-End Architecture & Scalability</strong><br>
 🔹 <strong>Design Systems & Component Libraries</strong><br>
 🔹 <strong>Real-Time Features & WebSockets</strong><br>
