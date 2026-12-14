@@ -2,7 +2,7 @@
   <a href="../jobup.md">🇺🇸 English</a> · <b>🇧🇷 Português</b>
 </p>
 
-# JobUp — Pipeline de Carreira com IA, Autofill Zero-AI & Coaching com Voz
+# JobUp — Pipeline de Carreira com IA, Autofill Zero-AI & Mock Interview com Voz
 
 <p align="center">
   <img src="../../assets/portfolio/pt-BR/jobup-01-hero.png" alt="JobUp Hero Showcase" width="100%" />
@@ -14,7 +14,23 @@
 
 ---
 
-## 01 · Análise ATS Detalhada & Central de Insights com IA
+## 01 · Detalhe da Vaga (Keywords, Etapas & Currículo Gerado)
+
+<p align="center">
+  <img src="../../assets/portfolio/pt-BR/jobup-05-job-detail.png" alt="JobUp Detalhe da Vaga — Keywords, Etapas e Currículo Gerado" width="100%" />
+</p>
+
+---
+
+## 02 · Mock Interview ao Vivo por Voz & Relatório de Avaliação
+
+<p align="center">
+  <img src="../../assets/portfolio/pt-BR/jobup-06-mock-interview.png" alt="JobUp Mock Interview ao Vivo e Relatório de Avaliação" width="100%" />
+</p>
+
+---
+
+## 03 · Análise ATS Detalhada & Central de Insights com IA
 
 <p align="center">
   <img src="../../assets/portfolio/pt-BR/jobup-02-spotlights.png" alt="JobUp Telas Reais — ATS e Insights" width="100%" />
@@ -22,7 +38,7 @@
 
 ---
 
-## 02 · Experiência Mobile Completa (Currículo IA, Radar & Colinha STAR)
+## 04 · Experiência Mobile Completa (Currículo IA, Radar & Colinha STAR)
 
 <p align="center">
   <img src="../../assets/portfolio/pt-BR/jobup-03-gallery.png" alt="JobUp Telas Reais — Currículo PDF, Radar e Colinha" width="100%" />
@@ -30,7 +46,7 @@
 
 ---
 
-## 03 · Gmail Sync & Arquitetura Multiplataforma
+## 05 · Gmail Sync & Arquitetura Multiplataforma
 
 <p align="center">
   <img src="../../assets/portfolio/pt-BR/jobup-04-architecture.png" alt="JobUp Gmail Sync e Arquitetura" width="100%" />

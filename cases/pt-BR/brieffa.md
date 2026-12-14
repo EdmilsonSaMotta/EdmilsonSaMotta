@@ -2,7 +2,7 @@
   <a href="../brieffa.md">🇺🇸 English</a> · <b>🇧🇷 Português</b>
 </p>
 
-# Brieffa — Marketplace Freelance de Design (Microfrontends & Pagamento Dual)
+# Brieffa — Marketplace de Design (Microfrontends & Pagamento Dual)
 
 <p align="center">
   <img src="../../assets/portfolio/pt-BR/brieffa-01-hero.png" alt="Brieffa Hero Showcase" width="100%" />

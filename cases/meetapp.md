@@ -16,19 +16,27 @@
 ## 01 · Fluid Bottom Sheets & Proximity Discovery
 
 <p align="center">
-  <img src="../assets/portfolio/en/meetapp-02-spotlights.png" alt="MeetApp Real Flutter iPhone Screens" width="100%" />
+  <img src="../assets/portfolio/en/meetapp-02-spotlights.png" alt="MeetApp Real Flutter App Screens" width="100%" />
 </p>
 
 ---
 
-## 02 · Live Map Discovery & Engineering Architecture
+## 02 · Activity Detail, Protected Group Chat & 4-Step Creation Wizard
 
 <p align="center">
-  <img src="../assets/portfolio/en/meetapp-03-architecture.png" alt="MeetApp Architecture & Live Discovery" width="100%" />
+  <img src="../assets/portfolio/en/meetapp-03-activity.png" alt="MeetApp Activity Detail, Chat Access & Creation Wizard" width="100%" />
+</p>
+
+---
+
+## 03 · Live Map Discovery & Engineering Architecture
+
+<p align="center">
+  <img src="../assets/portfolio/en/meetapp-04-architecture.png" alt="MeetApp Architecture & Live Discovery" width="100%" />
 </p>
 
 - **Map-First Native UX:** Interactive city boundary polygons, dynamic activity pins, 7-day calendar strip, and fluid Bottom Sheets keep geographic context alive at every tap.
-- **Automatic Group Chat & Presence:** Every created activity automatically spawns a real-time group chat room, complemented by 1:1 DMs and live nearby presence indicators.
+- **Activity Detail & Automatic Group Chat:** Protected meeting points stay hidden until participant approval; joining unlocks the dedicated real-time activity group chat room alongside 1:1 DMs.
 - **Safety-First & Global Ready:** One-tap block/report moderation with visual warning banners, full **EN / PT-BR** localization, Light & Dark Mode design system, Vercel Deeplinks, and Premium tier monetization.
 
 ---
