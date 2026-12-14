@@ -1,123 +1,91 @@
-<h1>👋 &nbsp;Hi there, I'm Edmilson — Software Engineer focused on <strong>scalable products</strong>, <strong>performance</strong>, and <strong>modern architectures</strong>.</h1>
-
-<h2>🚀 &nbsp;Featured Projects & Case Studies</h2>
-
-<p>
-  Click any project below to explore <strong>close-up feature spotlights</strong>, <strong>engineering architecture</strong>, and <strong>product decisions</strong>.
+<p align="right">
+  <b>🇺🇸 English</b> · <a href="./README.pt-BR.md">🇧🇷 Português</a>
 </p>
+
+<p align="center">
+  <img src="./assets/portfolio/en/profile-impact-banner.png" alt="Edmilson de Sá Motta — Senior Full-Stack Software Engineer & Product Architect" width="100%" />
+</p>
+
+<p align="center">
+  <b>Senior Full-Stack Software Engineer</b> · TypeScript · React · Next.js · Astro · Node.js · Flutter<br />
+  <sub>6+ years building scalable SaaS, fintech platforms, Design Systems, and mobile apps — backed by a B.S. in Computer Science and 6 years of UI/UX design experience. Open to senior remote roles (US/EU overlap, UTC−3) and select freelance architecture projects.</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/edmilson-motta/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:edd.contato@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img alt="Location" src="https://img.shields.io/badge/Florian%C3%B3polis%20%C2%B7%20UTC%E2%88%923-1f2328?style=for-the-badge" />
+  <img alt="Open to Remote & Freelance" src="https://img.shields.io/badge/Open%20to%20Remote%20%26%20Freelance-5947EC?style=for-the-badge" />
+</p>
+
+---
+
+## Selected Engineering Impact
+
+- **Iron Circle (U.S. · Software Engineer, 2025–2026):** Architected a scalable Storybook Design System and reusable component libraries across partner platforms — lifting frontend velocity by **~40%**, cutting release cycles from **5 days to under 1 day** via automated CI/CD, and reducing delivery errors by **~90%**. Also built a custom **Template Builder**, an **AWS S3 File Manager**, and **Node.js middleware** for HubSpot & Salesforce integrations.
+- **Efí Bank (Fintech · Software Engineer, 2021–2025):** Built a desktop-to-web architecture POC that reached **6 months of web parity in 2 months** — approved by leadership and adopted as the new core web architecture. Delivered **12 of the 55 core features** on Efí's new platform, technically led **2 engineers** on the desktop track, and earned **4 salary progressions in ~2 years**.
+- **Mereo (Freelance · Lead Engineer):** Designed and shipped a custom billing ERP that cut invoice processing from **5 days to under 1 hour**, replacing a manual 2-person workflow.
+
+---
+
+## Featured Products & Case Studies
+
+Click any project to inspect **real app screens**, **feature deep-dives**, and **engineering architecture**.
 
 <table>
   <tr>
-    <td width="100%">
+    <td width="100%" valign="top">
       <a href="./cases/brieffa.md">
-        <img src="./assets/portfolio/brieffa-01-hero.png" alt="Brieffa — Freelance Design Marketplace" width="100%" />
+        <img src="./assets/portfolio/en/brieffa-01-hero.png" alt="Brieffa — Freelance Design Marketplace" width="100%" />
       </a>
-      <br />
-      <strong>Brieffa — SaaS Freelance Marketplace (Microfrontends & Dual Payments)</strong><br />
-      <sub>Astro SSR + React 18 SPA + Admin Panel · Asaas PIX & Stripe · Supabase Realtime & RLS · Playwright E2E</sub><br />
-      <a href="./cases/brieffa.md"><strong>→ View Case Study (Feature Spotlights & Architecture)</strong></a> · <a href="https://brieffa.com">Live Site</a>
+      <h3><a href="./cases/brieffa.md">Brieffa</a> — Freelance Design Marketplace</h3>
+      <img alt="Production SaaS" src="https://img.shields.io/badge/SaaS-Live%20in%20Production-5947EC?style=flat-square" />
+      <img alt="Architecture" src="https://img.shields.io/badge/Microfrontends-Astro%20%2B%20React%2018-1f2328?style=flat-square" />
+      <img alt="Payments" src="https://img.shields.io/badge/Payments-Asaas%20PIX%20%2B%20Stripe-10B981?style=flat-square" />
+      <p>
+        End-to-end marketplace connecting companies and freelance designers. Public storefront and winning-proposal gallery run on <b>Astro SSR</b> for organic SEO, paired with an interactive <b>React 18 SPA</b>, an isolated moderation admin panel, <b>Supabase Realtime + RLS</b>, and a decoupled <code>PaymentProviderFactory</code> handling instant PIX (Asaas) and Stripe with Playwright E2E coverage.
+      </p>
+      <a href="./cases/brieffa.md"><b>Case Study (5 Real Screens & Architecture)</b></a> · <a href="https://brieffa.com">Live Site</a> · <a href="./cases/pt-BR/brieffa.md">Versão PT-BR</a>
     </td>
   </tr>
   <tr>
-    <td width="100%">
+    <td width="100%" valign="top">
       <a href="./cases/jobup.md">
-        <img src="./assets/portfolio/jobup-01-hero.png" alt="JobUp — AI Career Pipeline & Zero-AI Autofill" width="100%" />
+        <img src="./assets/portfolio/en/jobup-01-hero.png" alt="JobUp — AI Career Pipeline & Zero-AI Autofill" width="100%" />
       </a>
-      <br />
-      <strong>JobUp — AI Career Ecosystem (Flutter App + Chrome Extension + Hono BFF)</strong><br />
-      <sub>Zero-AI Deterministic Autofill · 8-Stage Kanban · Gmail Sync · Voice Mock Interviews (Fish Audio / Sherpa-ONNX)</sub><br />
-      <a href="./cases/jobup.md"><strong>→ View Case Study (Feature Spotlights & Architecture)</strong></a>
+      <h3><a href="./cases/jobup.md">JobUp</a> — AI Career Pipeline, Zero-AI Autofill & Voice Coaching</h3>
+      <img alt="Mobile + Extension" src="https://img.shields.io/badge/Platform-Flutter%20%2B%20Chrome%20MV3-F11075?style=flat-square" />
+      <img alt="BFF" src="https://img.shields.io/badge/Backend-Hono%20BFF%20%2B%20Supabase-1f2328?style=flat-square" />
+      <img alt="Voice AI" src="https://img.shields.io/badge/Voice%20AI-Fish%20Audio%20%2B%20Sherpa--ONNX-1f2328?style=flat-square" />
+      <p>
+        Cross-platform career ecosystem synced in real time between a <b>Flutter mobile app</b> and a <b>Chrome MV3 Extension</b> through a unified <b>Hono BFF</b>. Features deterministic <b>Zero-AI Autofill</b> ($0 LLM cost), an 8-stage Kanban pipeline, <b>Gmail → Kanban</b> reply sync, ATS gap scoring, tailored PDF resumes, Early Applier Job Radar, and voice-powered STAR Mock Interviews.
+      </p>
+      <a href="./cases/jobup.md"><b>Case Study (8 Real Screens & Architecture)</b></a> · <a href="./cases/pt-BR/jobup.md">Versão PT-BR</a>
     </td>
   </tr>
   <tr>
-    <td width="100%">
+    <td width="100%" valign="top">
       <a href="./cases/meetapp.md">
-        <img src="./assets/portfolio/meetapp-01-hero.png" alt="MeetApp — Map-First Geolocation Social Platform" width="100%" />
+        <img src="./assets/portfolio/en/meetapp-01-hero.png" alt="MeetApp — Map-First Geolocation Social Platform" width="100%" />
       </a>
-      <br />
-      <strong>MeetApp — Map-First Social Platform for Real-World Activities</strong><br />
-      <sub>Flutter (iOS / Android / Web) · Geolocation & Bottom Sheets · Auto Group Chat · Safety-First · PT-BR/EN</sub><br />
-      <a href="./cases/meetapp.md"><strong>→ View Case Study (Feature Spotlights & Architecture)</strong></a> · <a href="https://meetapp-six.vercel.app">Live Web</a>
+      <h3><a href="./cases/meetapp.md">MeetApp</a> — Map-First Social Platform for Real-World Activities</h3>
+      <img alt="Mobile App" src="https://img.shields.io/badge/Mobile-Flutter%20(iOS%20%26%20Android)-0EA5E9?style=flat-square" />
+      <img alt="Realtime" src="https://img.shields.io/badge/Realtime-Supabase%20%2B%20Google%20Maps-1f2328?style=flat-square" />
+      <img alt="i18n" src="https://img.shields.io/badge/i18n-EN%20%26%20PT--BR-1f2328?style=flat-square" />
+      <p>
+        Map-First geolocation mobile app built in <b>Flutter</b> to connect people around local real-world activities. Every interaction floats as native Bottom Sheets over live city polygons so spatial context never disappears — paired with automatic group chats per activity, 1:1 DMs, Safety-First moderation, Vercel Deeplinks, and a Premium tier.
+      </p>
+      <a href="./cases/meetapp.md"><b>Case Study (4 iPhone Screens & Architecture)</b></a> · <a href="./cases/pt-BR/meetapp.md">Versão PT-BR</a>
     </td>
   </tr>
 </table>
 
-<hr />
+---
 
-<h2>👨🏻‍💻 &nbsp;About Me</h2>
-
-⚠️ Modern products don’t scale with <strong>messy codebases</strong> and <strong>disconnected systems</strong>.
-<br>
-✅ They scale with <strong>scalable architecture</strong>, <strong>performance-focused engineering</strong>, and <strong>strong product execution</strong>.
-<br>
-
-🚀 &nbsp;For <strong>6+ years</strong>, I’ve helped companies build scalable platforms, dashboards, landing pages, design systems, APIs, and <strong>high-performance applications</strong> across both front-end and back-end environments.
-<br>
-<br>
-🌎 &nbsp;I’ve collaborated with <strong>international teams</strong> and <strong>U.S.-based companies</strong>, contributing to scalable architectures, reusable systems, automation pipelines, and high-performance platforms.
-<br>
-<br>
-🎨 &nbsp;What differentiates me is my strong background in <strong>graphic design</strong> and <strong>UI/UX</strong>, with over 6 years of experience creating <strong>user-centered interfaces</strong> and scalable design systems.
-<br>
-<br>
-🏗️ &nbsp;I combine <strong>engineering</strong>, <strong>product thinking</strong>, and <strong>design knowledge</strong> to create systems that are fast, maintainable, and built for long-term growth.
-<br>
-<br>
-⚡ &nbsp;My experience includes scalable front-end ecosystems, <strong>real-time systems</strong>, APIs, <strong>CI/CD workflows</strong>, cloud integrations, and reusable component architectures.
-<br>
-<br>
-💼 &nbsp;I enjoy building products focused on <strong>scalability</strong>, <strong>usability</strong>, <strong>automation</strong>, and <strong>measurable business impact</strong>.
-
-<h2>📌 &nbsp;Front-End Engineering & Scalability</h2>
-
-<p>
-I build scalable applications using modern technologies such as <strong>React.js</strong>, <strong>Angular</strong>, <strong>Vue.js</strong>, <strong>Next.js</strong>, <strong>Astro</strong>, <strong>Flutter</strong>, <strong>TypeScript</strong>, and <strong>JavaScript</strong>.<br>
-My focus is on <strong>reusable components</strong>, <strong>responsive interfaces</strong>, <strong>clean architecture</strong>, maintainability, and scalable front-end ecosystems.<br>
-I also have strong experience developing <strong>Design Systems</strong>, component libraries, landing pages, dashboards, and desktop applications.<br>
+<p align="center">
+  <sub><b>Day to day:</b> TypeScript · React · Next.js · Astro · Vue · Angular · Flutter / Dart · Node.js · Hono · Supabase · PostgreSQL · AWS S3 · Design Systems (Storybook / shadcn/ui) · Microfrontends · Playwright E2E · CI/CD · LLM / MCP Integrations</sub>
 </p>
 
-<h2>📌 &nbsp;Back-End & Integrations</h2>
-
-<p>
-Beyond front-end engineering, I also work with <strong>Node.js</strong>, <strong>Hono</strong>, <strong>Supabase</strong>, APIs, authentication flows, automation systems, real-time features, cloud services, and <strong>third-party integrations</strong> (Stripe, Asaas, Gmail, Firebase) focused on scalability and reliability.<br>
-I enjoy building reliable systems with <strong>strong architecture</strong>, maintainability, and <strong>performance optimization</strong>.
-</p>
-
-<h2>📌 &nbsp;Performance & Product Development</h2>
-
-<p>
-From <strong>rendering optimization</strong> and <strong>API performance</strong> to CI/CD workflows and scalable Design Systems, I focus on delivering polished and reliable user experiences.
-</p>
-
-✅ Led the development of <strong>scalable Design Systems</strong> and reusable architectures.<br>
-✅ Built automation systems that reduced invoice issuance from <strong>5 days to less than 1 hour</strong>.<br>
-✅ Contributed to <strong>core features</strong> in large-scale fintech platforms.<br>
-✅ Improved development velocity through scalable front-end architecture and reusable systems.<br>
-✅ Developed <strong>high-performance landing pages</strong> and scalable partner platforms.<br>
-
-<h2>🚀 &nbsp;How I Work</h2>
-
-✔️ I focus on <strong>scalable</strong> and <strong>maintainable solutions</strong>.<br>
-✔️ I care deeply about <strong>performance</strong>, <strong>usability</strong>, and <strong>clean architecture</strong>.<br>
-✔️ I solve problems <strong>proactively</strong> and independently.<br>
-✔️ I bridge <strong>design</strong>, <strong>product</strong>, and <strong>engineering</strong> effectively.<br>
-✔️ I adapt quickly to <strong>complex systems</strong> and new technologies.<br>
-✔️ I build with <strong>long-term product growth</strong> in mind.<br>
-
-<h2>🎯 &nbsp;Specialties</h2>
-
-🔹 <strong>React, Angular, Vue.js, Astro & Next.js</strong><br>
-🔹 <strong>Flutter / Dart & Chrome Extensions (MV3)</strong><br>
-🔹 <strong>TypeScript & JavaScript</strong><br>
-🔹 <strong>Node.js, Hono, Supabase & API Integrations</strong><br>
-🔹 <strong>Front-End Architecture & Scalability</strong><br>
-🔹 <strong>Design Systems & Component Libraries</strong><br>
-🔹 <strong>Real-Time Features & WebSockets</strong><br>
-🔹 <strong>Performance Optimization</strong><br>
-🔹 <strong>CI/CD & Modern Development Workflows</strong><br>
-🔹 <strong>AWS & Cloud Integrations</strong><br>
-🔹 <strong>UI/UX & Graphic Design Background</strong><br>
-
-<p>
-🙌 Across fintechs, SaaS platforms, startups, and international teams, I’ve contributed to products focused on <strong>scalability, usability, automation, and measurable business impact.</strong>
+<p align="center">
+  <sub>Most of my commercial and client work lives in private repositories. Reach me on <a href="https://www.linkedin.com/in/edmilson-motta/">LinkedIn</a> or at <a href="mailto:edd.contato@gmail.com">edd.contato@gmail.com</a> — replies within 24h, UTC−3.</sub>
 </p>

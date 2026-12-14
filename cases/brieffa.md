@@ -1,44 +1,43 @@
+<p align="right">
+  <b>🇺🇸 English</b> · <a href="./pt-BR/brieffa.md">🇧🇷 Português</a>
+</p>
+
 # Brieffa — Freelance Design Marketplace (Microfrontends & Dual Payments)
 
 <p align="center">
-  <img src="../assets/portfolio/brieffa-01-hero.png" alt="Brieffa Hero Showcase" width="100%" />
+  <img src="../assets/portfolio/en/brieffa-01-hero.png" alt="Brieffa Hero Showcase" width="100%" />
 </p>
 
 > **Live Platform:** [brieffa.com](https://brieffa.com) · **Status:** Production SaaS (Private Monorepo)  
-> **Role:** Full-Stack Product Engineer & Architect (UI/UX, Frontend, Backend, Payments, E2E)
+> **Role:** Full-Stack Product Engineer & Architect (UI/UX, Microfrontends, Payments, Realtime, E2E)
 
 ---
 
-## 🎯 The Problem & Product Solution
-
-Hiring freelance designers often breaks down across scattered spreadsheets, manual PIX transfers, unverified portfolios, and zero visibility into project deadlines.
-
-**Brieffa** solves this end-to-end as a production freelance marketplace connecting clients and designers — combining **high-SEO public acquisition (Astro SSR)** with a **realtime interactive platform (React 18 SPA)**, an **isolated moderation admin panel**, and **automated dual-gateway payments (Asaas PIX/Boleto + Stripe)**.
-
----
-
-## 🔍 Feature Spotlights (Up Close)
+## 01 · Winning Proposals & Transparent Pricing
 
 <p align="center">
-  <img src="../assets/portfolio/brieffa-02-spotlights.png" alt="Brieffa Feature Spotlights" width="100%" />
+  <img src="../assets/portfolio/en/brieffa-02-spotlights.png" alt="Brieffa Real Screens — Vitrine & Pricing" width="100%" />
 </p>
-
-### Key Capabilities Built
-- **Dual Payment Engine (`PaymentProviderFactory`):** Decoupled payment layer supporting **Asaas** (instant PIX & Boleto in Brazil) and **Stripe** (international cards), with idempotent webhooks and automated status transitions.
-- **Realtime Proposals, Forum & Notifications:** Powered by Supabase Realtime with event throttling, Zustand feature stores, and React Query request deduplication.
-- **Microfrontend Architecture on Vercel:** Public pages (`/vitrine`, `/designers/[slug]`, `/blog`) served via **Astro SSG/SSR** for maximum SEO, seamlessly paired with **React 18 + Vite** for authenticated workflows (`/painel`, `/projetos`, `/carteira`).
-- **Security, Compliance & Quality:** Row Level Security (RLS) across Postgres and Storage buckets, strict Zod validation, LGPD privacy flows, and dedicated **Playwright E2E** suites for payment and core flows.
 
 ---
 
-## 🏗️ Engineering Architecture & User Journey
+## 02 · Two-Sided Marketplace Flows (Clients & Designers)
 
 <p align="center">
-  <img src="../assets/portfolio/brieffa-03-architecture.png" alt="Brieffa Architecture and User Flow" width="100%" />
+  <img src="../assets/portfolio/en/brieffa-03-flows.png" alt="Brieffa Real Screens — Client & Designer Journeys" width="100%" />
 </p>
 
-### Tech Stack
-`React 18` · `Astro` · `TypeScript` · `Vite` · `Tailwind CSS` · `shadcn/ui` · `Zustand` · `React Query` · `Supabase (Postgres, Auth, Storage, Realtime, RLS)` · `Asaas` · `Stripe` · `React Email` · `Playwright` · `Docker` · `Vercel`
+---
+
+## 03 · Engineering Architecture & Technical Decisions
+
+<p align="center">
+  <img src="../assets/portfolio/en/brieffa-04-architecture.png" alt="Brieffa Architecture" width="100%" />
+</p>
+
+- **Microfrontend Monorepo on Vercel:** Public SEO pages (`/vitrine`, `/precos`, `/blog`) run on **Astro SSR/SSG** while authenticated product flows (`/painel`, `/projetos`, `/carteira`) run on **React 18 + Vite**, alongside an isolated **Admin SPA** and **React Email** server.
+- **Dual Payment Engine (`PaymentProviderFactory`):** Supports instant **Asaas PIX / Boleto** in Brazil and **Stripe** globally, with idempotent webhooks and dedicated Playwright E2E payment suites.
+- **Realtime & Security:** Supabase Postgres + Storage protected by **Row Level Security (RLS)**, throttled Supabase Realtime notifications, Zustand feature stores, and strict Zod schema validation.
 
 ---
 
