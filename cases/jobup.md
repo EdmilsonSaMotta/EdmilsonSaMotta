@@ -14,31 +14,47 @@
 
 ---
 
-## 01 · Job Detail Workspace (Keywords, Stages & Generated Resume)
+## 01 · Desktop Job Detail (Populated Stages & Generated AI Resume)
 
 <p align="center">
-  <img src="../assets/portfolio/en/jobup-05-job-detail.png" alt="JobUp Job Detail — Keywords, Stages & Tailored Resume" width="100%" />
+  <img src="../assets/portfolio/en/jobup-07-desktop-detail.png" alt="JobUp Desktop Job Detail — Stages and Generated AI Resume" width="100%" />
 </p>
 
 ---
 
-## 02 · Live AI Voice Mock Interview & Evaluation Report
+## 02 · Complete 3-Step AI Voice Mock Interview Flow
 
 <p align="center">
-  <img src="../assets/portfolio/en/jobup-06-mock-interview.png" alt="JobUp Live AI Voice Mock Interview and Scored Evaluation" width="100%" />
+  <img src="../assets/portfolio/en/jobup-08-mock-flow.png" alt="JobUp 3-Step Mock Interview Flow — Briefing, Live Voice Call, Evaluation Report" width="100%" />
 </p>
 
 ---
 
-## 03 · Deep ATS Analysis & AI Insights Hub
+## 03 · Full Insights Page (Daily Actions, AI Summary & Funnel Charts)
 
 <p align="center">
-  <img src="../assets/portfolio/en/jobup-02-spotlights.png" alt="JobUp Real Screens — ATS & Insights" width="100%" />
+  <img src="../assets/portfolio/en/jobup-09-insights-page.png" alt="JobUp Full Insights Dashboard and Conversion Charts" width="100%" />
 </p>
 
 ---
 
-## 04 · Full Mobile Experience (AI Resumes, Job Radar & STAR Cheat Sheet)
+## 04 · Mobile Job Detail Workspace (Keywords, Stages & Tailored CV)
+
+<p align="center">
+  <img src="../assets/portfolio/en/jobup-05-job-detail.png" alt="JobUp Mobile Job Detail — Keywords, Stages & Tailored Resume" width="100%" />
+</p>
+
+---
+
+## 05 · Mobile ATS Analysis & AI Insights
+
+<p align="center">
+  <img src="../assets/portfolio/en/jobup-02-spotlights.png" alt="JobUp Mobile Real Screens — ATS & Insights" width="100%" />
+</p>
+
+---
+
+## 06 · Full Mobile Experience (AI Resumes, Job Radar & STAR Cheat Sheet)
 
 <p align="center">
   <img src="../assets/portfolio/en/jobup-03-gallery.png" alt="JobUp Real Screens — AI Resume, Radar & Interview Cheat Sheet" width="100%" />
@@ -46,7 +62,7 @@
 
 ---
 
-## 05 · Gmail Sync & Cross-Platform Architecture
+## 07 · Gmail Sync & Cross-Platform Architecture
 
 <p align="center">
   <img src="../assets/portfolio/en/jobup-04-architecture.png" alt="JobUp Gmail Sync & Architecture" width="100%" />

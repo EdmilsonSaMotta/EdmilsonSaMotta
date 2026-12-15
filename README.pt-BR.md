@@ -53,7 +53,7 @@ Clique em qualquer projeto para explorar **telas reais do produto**, **detalhame
       <p>
         Marketplace completo conectando empresas a designers independentes. Vitrine pública e galeria de propostas vencedoras em <b>Astro SSR</b> para SEO orgânico, integradas a uma <b>SPA em React 18</b>, briefing assistido por IA, painel administrativo isolado, <b>Supabase Realtime + RLS</b> e um <code>PaymentProviderFactory</code> desacoplado com PIX instantâneo (Asaas) e Stripe coberto por testes E2E em Playwright.
       </p>
-      <a href="./cases/pt-BR/brieffa.md"><b>Ver Case Study (5 Telas Reais & Arquitetura)</b></a> · <a href="https://brieffa.com">Site ao Vivo</a> · <a href="./cases/brieffa.md">English Version</a>
+      <a href="./cases/pt-BR/brieffa.md"><b>Ver Case Study (7 Telas Reais & Arquitetura)</b></a> · <a href="https://brieffa.com">Site ao Vivo</a> · <a href="./cases/brieffa.md">English Version</a>
     </td>
   </tr>
   <tr>
@@ -68,7 +68,7 @@ Clique em qualquer projeto para explorar **telas reais do produto**, **detalhame
       <p>
         Ecossistema multiplataforma sincronizado em tempo real entre um <b>app mobile Flutter</b> e uma <b>Extensão Chrome MV3</b> via <b>Hono BFF</b>. Inclui <b>Autofill Determinístico Zero-AI</b> (custo $0 de LLM), Kanban de 8 etapas, <b>Detalhe da Vaga</b> com keywords ATS e currículo PDF gerado sob medida, sincronização <b>Gmail → Kanban</b>, Radar Early Applier e <b>Mock Interviews ao vivo por voz</b> com relatório de avaliação.
       </p>
-      <a href="./cases/pt-BR/jobup.md"><b>Ver Case Study (12 Telas Reais & Arquitetura)</b></a> · <a href="./cases/jobup.md">English Version</a>
+      <a href="./cases/pt-BR/jobup.md"><b>Ver Case Study (16 Telas Reais & Arquitetura)</b></a> · <a href="./cases/jobup.md">English Version</a>
     </td>
   </tr>
   <tr>

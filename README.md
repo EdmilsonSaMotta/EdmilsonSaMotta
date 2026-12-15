@@ -53,7 +53,7 @@ Click any project to inspect **real app screens**, **feature deep-dives**, and *
       <p>
         End-to-end marketplace connecting companies and independent designers. Public storefront and winning-proposal gallery run on <b>Astro SSR</b> for organic SEO, paired with an interactive <b>React 18 SPA</b>, AI-assisted project briefing, an isolated moderation admin panel, <b>Supabase Realtime + RLS</b>, and a decoupled <code>PaymentProviderFactory</code> handling instant PIX (Asaas) and Stripe with Playwright E2E coverage.
       </p>
-      <a href="./cases/brieffa.md"><b>Case Study (5 Real Screens & Architecture)</b></a> · <a href="https://brieffa.com">Live Site</a> · <a href="./cases/pt-BR/brieffa.md">Versão PT-BR</a>
+      <a href="./cases/brieffa.md"><b>Case Study (7 Real Screens & Architecture)</b></a> · <a href="https://brieffa.com">Live Site</a> · <a href="./cases/pt-BR/brieffa.md">Versão PT-BR</a>
     </td>
   </tr>
   <tr>
@@ -68,7 +68,7 @@ Click any project to inspect **real app screens**, **feature deep-dives**, and *
       <p>
         Cross-platform career ecosystem synced in real time between a <b>Flutter mobile app</b> and a <b>Chrome MV3 Extension</b> through a unified <b>Hono BFF</b>. Features deterministic <b>Zero-AI Autofill</b> ($0 LLM cost), an 8-stage Kanban pipeline, <b>Job Detail workspace</b> with keyword highlights & tailored PDF resumes, <b>Gmail → Kanban</b> reply sync, Early Applier Job Radar, and live voice <b>AI Mock Interviews</b> with scored evaluation reports.
       </p>
-      <a href="./cases/jobup.md"><b>Case Study (12 Real Screens & Architecture)</b></a> · <a href="./cases/pt-BR/jobup.md">Versão PT-BR</a>
+      <a href="./cases/jobup.md"><b>Case Study (16 Real Screens & Architecture)</b></a> · <a href="./cases/pt-BR/jobup.md">Versão PT-BR</a>
     </td>
   </tr>
   <tr>

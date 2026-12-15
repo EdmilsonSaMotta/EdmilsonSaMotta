@@ -13,7 +13,15 @@
 
 ---
 
-## 01 · Winning Proposals & Transparent Pricing
+## 01 · Live Project Detail, Submitted Proposals & Proposal Modal
+
+<p align="center">
+  <img src="../assets/portfolio/en/brieffa-05-project-proposals.png" alt="Brieffa Project Detail and Proposal Detail Modal" width="100%" />
+</p>
+
+---
+
+## 02 · Winning Proposals Showcase & Transparent Pricing
 
 <p align="center">
   <img src="../assets/portfolio/en/brieffa-02-spotlights.png" alt="Brieffa Real Screens — Vitrine & Pricing" width="100%" />
@@ -21,7 +29,7 @@
 
 ---
 
-## 02 · Two-Sided Marketplace Flows (Clients & Designers)
+## 03 · Two-Sided Marketplace Flows (Clients & Designers)
 
 <p align="center">
   <img src="../assets/portfolio/en/brieffa-03-flows.png" alt="Brieffa Real Screens — Client & Designer Journeys" width="100%" />
@@ -29,7 +37,7 @@
 
 ---
 
-## 03 · Engineering Architecture & Technical Decisions
+## 04 · Engineering Architecture & Technical Decisions
 
 <p align="center">
   <img src="../assets/portfolio/en/brieffa-04-architecture.png" alt="Brieffa Architecture" width="100%" />
@@ -37,7 +45,7 @@
 
 - **Microfrontend Monorepo on Vercel:** Public SEO pages (`/vitrine`, `/precos`, `/blog`) run on **Astro SSR/SSG** while authenticated product flows (`/painel`, `/projetos`, `/carteira`) run on **React 18 + Vite**, alongside an isolated **Admin SPA** and **React Email** server.
 - **Dual Payment Engine (`PaymentProviderFactory`):** Supports instant **Asaas PIX / Boleto** in Brazil and **Stripe** globally, with idempotent webhooks and dedicated Playwright E2E payment suites.
-- **Realtime & Security:** Supabase Postgres + Storage protected by **Row Level Security (RLS)**, throttled Supabase Realtime notifications, Zustand feature stores, and strict Zod schema validation.
+- **Realtime & Security:** Supabase Postgres + Storage protected by **Row Level Security (RLS)**, throttled Supabase Realtime notifications, private client-designer messaging per proposal, Zustand feature stores, and strict Zod schema validation.
 
 ---
 
