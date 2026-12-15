@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="./assets/portfolio/pt-BR/profile-impact-banner.png" alt="Edmilson de Sá Motta — Engenheiro de Software Full-Stack Sênior & Arquiteto de Produto" width="100%" />
+  <img src="./assets/portfolio/pt-BR/profile-impact-banner.png" alt="Edmilson de Sá Motta — Engenheiro Full-Stack Sênior AI-Native & Arquiteto de Produto" width="100%" />
 </p>
 
 <p align="center">
-  <b>Engenheiro de Software Full-Stack Sênior</b> · TypeScript · React · Next.js · Vue · Angular · Astro · Flutter · Node.js · NestJS · PostgreSQL · Supabase · AWS · Docker<br />
-  <sub>6+ anos desenvolvendo SaaS escaláveis, plataformas fintech, Design Systems, Microfrontends e apps mobile — unindo Bacharelado em Ciência da Computação a 6 anos de experiência em Design & UI/UX. Aberto a vagas sênior remotas e contratos internacionais/PJ (UTC−3).</sub>
+  <b>Engenheiro Full-Stack Sênior AI-Native</b> · TypeScript · React · Next.js · Vue · Angular · Astro · Flutter · Node.js · NestJS · PostgreSQL · Supabase · AWS · Docker · LLMs & MCP<br />
+  <sub>6+ anos desenvolvendo SaaS escaláveis, plataformas fintech, Design Systems, Microfrontends e apps mobile — combinando engenharia AI-Native (Spec-Driven Dev, Engenharia de Contexto, agentes LLM) com Bacharelado em Ciência da Computação e 6 anos de experiência em Design & UI/UX. Aberto a vagas sênior remotas e contratos internacionais/PJ (UTC−3).</sub>
 </p>
 
 <p align="center">
@@ -28,6 +28,14 @@
 
 ---
 
+## Engenharia AI-Native & Sistemas com LLMs
+
+- **Desenvolvimento Acelerado por IA com Rigor Técnico:** Utilizo **Spec-Driven Development**, **Engenharia de Contexto**, **Claude Code**, **Cursor**, **GitHub Copilot** e **servidores MCP** no dia a dia para transformar especificações em código de produção testado e sustentável (DDD, TypeScript estrito, Playwright E2E) com velocidade de entrega muito acima da média.
+- **Arquitetura Híbrida (IA + Determinístico):** No **JobUp**, combinei recursos de IA generativa (análise ATS, geração de CV/Carta em PDF, Q&A multi-turno e entrevistas por voz com **Fish Audio / Sherpa-ONNX**) com um **motor determinístico de Autofill Zero-AI ($0 de custo em LLM)** onde velocidade e previsibilidade superam o gasto de tokens.
+- **Ferramentas Open-Source em MCP:** Criador do [mysql-mcp-server](https://github.com/EdmilsonSaMotta/mysql-mcp-server), um servidor Model Context Protocol que conecta agentes de codificação diretamente a bancos MySQL via schemas estruturados.
+
+---
+
 ## Produtos em Destaque & Case Studies
 
 Clique em qualquer projeto para explorar **telas reais do produto**, **detalhamento das funcionalidades** e **arquitetura técnica**.
@@ -43,7 +51,7 @@ Clique em qualquer projeto para explorar **telas reais do produto**, **detalhame
       <img alt="Arquitetura" src="https://img.shields.io/badge/Microfrontends-Astro%20%2B%20React%2018-1f2328?style=flat-square" />
       <img alt="Pagamentos" src="https://img.shields.io/badge/Pagamentos-Asaas%20PIX%20%2B%20Stripe-10B981?style=flat-square" />
       <p>
-        Marketplace completo conectando empresas a designers independentes. Vitrine pública e galeria de propostas vencedoras em <b>Astro SSR</b> para SEO orgânico, integradas a uma <b>SPA em React 18</b>, painel administrativo isolado, <b>Supabase Realtime + RLS</b> e um <code>PaymentProviderFactory</code> desacoplado com PIX instantâneo (Asaas) e Stripe coberto por testes E2E em Playwright.
+        Marketplace completo conectando empresas a designers independentes. Vitrine pública e galeria de propostas vencedoras em <b>Astro SSR</b> para SEO orgânico, integradas a uma <b>SPA em React 18</b>, briefing assistido por IA, painel administrativo isolado, <b>Supabase Realtime + RLS</b> e um <code>PaymentProviderFactory</code> desacoplado com PIX instantâneo (Asaas) e Stripe coberto por testes E2E em Playwright.
       </p>
       <a href="./cases/pt-BR/brieffa.md"><b>Ver Case Study (5 Telas Reais & Arquitetura)</b></a> · <a href="https://brieffa.com">Site ao Vivo</a> · <a href="./cases/brieffa.md">English Version</a>
     </td>
@@ -83,7 +91,7 @@ Clique em qualquer projeto para explorar **telas reais do produto**, **detalhame
 ---
 
 <p align="center">
-  <sub><b>Stack Principal & Arquitetura:</b> TypeScript · JavaScript · React · Next.js · Vue.js · Angular · Astro · Flutter / Dart · Electron · Node.js · NestJS · Hono · Express · GraphQL · APIs REST · PostgreSQL · Supabase · MongoDB · Prisma · AWS (S3, Lambda, SES) · Docker · Design Systems (Storybook, Tailwind, shadcn/ui) · Microfrontends · DDD & Clean Architecture · Playwright · Cypress · Vitest · Jest · GitHub Actions · CI/CD · LLMs & MCP</sub>
+  <sub><b>Stack Principal & Arquitetura:</b> TypeScript · JavaScript · React · Next.js · Vue.js · Angular · Astro · Flutter / Dart · Electron · Node.js · NestJS · Hono · Express · GraphQL · APIs REST · PostgreSQL · Supabase · MongoDB · Prisma · AWS (S3, Lambda, SES) · Docker · Design Systems (Storybook, Tailwind, shadcn/ui) · Microfrontends · DDD & Clean Architecture · Playwright · Cypress · Vitest · Jest · GitHub Actions · CI/CD · Spec-Driven Dev · Engenharia de Contexto · Claude Code · Cursor · LLMs & MCP</sub>
 </p>
 
 <p align="center">
