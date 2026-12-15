@@ -53,7 +53,7 @@ Click any project to inspect **real app screens**, **feature deep-dives**, and *
       <p>
         End-to-end marketplace connecting companies and independent designers. Public storefront and winning-proposal gallery run on <b>Astro SSR</b> for organic SEO, paired with an interactive <b>React 18 SPA</b>, AI-assisted project briefing, an isolated moderation admin panel, <b>Supabase Realtime + RLS</b>, and a decoupled <code>PaymentProviderFactory</code> handling instant PIX (Asaas) and Stripe with Playwright E2E coverage.
       </p>
-      <a href="./cases/brieffa.md"><b>Case Study (7 Real Screens & Architecture)</b></a> · <a href="https://brieffa.com">Live Site</a> · <a href="./cases/pt-BR/brieffa.md">Versão PT-BR</a>
+      <a href="./cases/brieffa.md"><b>Case Study (9 Real Screens & Architecture)</b></a> · <a href="https://brieffa.com">Live Site</a> · <a href="./cases/pt-BR/brieffa.md">Versão PT-BR</a>
     </td>
   </tr>
   <tr>

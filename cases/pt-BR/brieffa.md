@@ -21,7 +21,15 @@
 
 ---
 
-## 02 · Vitrine de Propostas Vencedoras & Precificação Transparente
+## 02 · Criação de Novo Projeto com IA & Resumo do Checkout
+
+<p align="center">
+  <img src="../../assets/portfolio/pt-BR/brieffa-06-create-checkout.png" alt="Brieffa Criação de Projeto com IA e Resumo de Checkout" width="100%" />
+</p>
+
+---
+
+## 03 · Vitrine de Propostas Vencedoras & Precificação Transparente
 
 <p align="center">
   <img src="../../assets/portfolio/pt-BR/brieffa-02-spotlights.png" alt="Brieffa Telas Reais — Vitrine e Preços" width="100%" />

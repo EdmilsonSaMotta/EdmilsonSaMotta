@@ -53,7 +53,7 @@ Clique em qualquer projeto para explorar **telas reais do produto**, **detalhame
       <p>
         Marketplace completo conectando empresas a designers independentes. Vitrine pública e galeria de propostas vencedoras em <b>Astro SSR</b> para SEO orgânico, integradas a uma <b>SPA em React 18</b>, briefing assistido por IA, painel administrativo isolado, <b>Supabase Realtime + RLS</b> e um <code>PaymentProviderFactory</code> desacoplado com PIX instantâneo (Asaas) e Stripe coberto por testes E2E em Playwright.
       </p>
-      <a href="./cases/pt-BR/brieffa.md"><b>Ver Case Study (7 Telas Reais & Arquitetura)</b></a> · <a href="https://brieffa.com">Site ao Vivo</a> · <a href="./cases/brieffa.md">English Version</a>
+      <a href="./cases/pt-BR/brieffa.md"><b>Ver Case Study (9 Telas Reais & Arquitetura)</b></a> · <a href="https://brieffa.com">Site ao Vivo</a> · <a href="./cases/brieffa.md">English Version</a>
     </td>
   </tr>
   <tr>

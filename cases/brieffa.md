@@ -21,7 +21,15 @@
 
 ---
 
-## 02 · Winning Proposals Showcase & Transparent Pricing
+## 02 · AI Project Creation & Live Checkout Summary
+
+<p align="center">
+  <img src="../assets/portfolio/en/brieffa-06-create-checkout.png" alt="Brieffa AI Briefing Creation and Checkout Summary" width="100%" />
+</p>
+
+---
+
+## 03 · Winning Proposals Showcase & Transparent Pricing
 
 <p align="center">
   <img src="../assets/portfolio/en/brieffa-02-spotlights.png" alt="Brieffa Real Screens — Vitrine & Pricing" width="100%" />
